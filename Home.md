@@ -1,5 +1,6 @@
 # Troubleshooting Situation 1 – Problème de résolution DNS 
-
+● **Auteur** : Daniel Guimaraes <br>
+● **Date** : 26/11/2025
 ## 🔎 1. Symptôme observé
 Les clients du réseau peuvent atteindre Internet via une IP :
 

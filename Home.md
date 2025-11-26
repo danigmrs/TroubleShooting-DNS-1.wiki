@@ -103,12 +103,13 @@ forward only;
 ## 🧪 6. Vérification
 
 ```bash
-ping www.google.com → OK
+ping www.google.com    → OK
+ping www.woodytoys.lab → OK
 ```
 
 Dans Wireshark :  
 - Réponse A valide  
-- Plus de "Refused"
+- Plus de "Refused" → "No ERROR"
 <img width="1455" height="681" alt="Capture d’écran 2025-11-26 201006" src="https://github.com/user-attachments/assets/28588361-5a78-466e-b2b8-6377dbb1845e" />
 
 ---

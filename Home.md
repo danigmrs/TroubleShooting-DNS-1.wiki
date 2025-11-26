@@ -1,4 +1,4 @@
-# Troubleshooting – Problème de résolution DNS (`ping www.google.com` impossible)
+# Troubleshooting Situation 1 – Problème de résolution DNS 
 
 ## 🔎 1. Symptôme observé
 Les clients du réseau peuvent atteindre Internet via une IP :

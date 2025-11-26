@@ -1,0 +1,1 @@
+Utilisation de chatGPT pour la mise en page du wiki.

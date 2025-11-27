@@ -96,6 +96,7 @@ forwarders {
 
 forward only;
 ```
+<img width="1840" height="974" alt="Capture d’écran 2025-11-27 152400" src="https://github.com/user-attachments/assets/dce768f4-0def-47be-a2e1-d2ec587a9b89" />
 
 → BIND utilise uniquement les DNS publics pour la résolution externe.
 ![alt](url)
